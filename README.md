@@ -235,11 +235,7 @@ iot-security-transmission/
 
 ## 📸 截图展示
 
-> 详见 `screenshots/` 目录
 
-| 发送端界面 | 接收端界面 |
-|-----------|-----------|
-| ![sender](screenshots/sender_gui.png) | ![receiver](screenshots/receiver_gui.png) |
 
 ---
 
@@ -265,17 +261,9 @@ iot-security-transmission/
 
 ---
 
-## 📄 许可证
-
-本项目基于 [MIT License](LICENSE) 开源。
-
----
 
 ## 👤 作者
 
-- **姓名**: [你的名字]
-- **学校**: [你的学校]
-- **专业**: [你的专业]
-- **邮箱**: [your.email@example.com]
+陈佳鑫
 
 > 本项目为课程设计作品，仅供学习交流使用。
